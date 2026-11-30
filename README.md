@@ -9,6 +9,31 @@ departments triage and resolve them, administrators see the patterns.
 - `verification.md` — the test plan
 - `CLAUDE.md` — working notes and conventions
 
+## Example incident photos
+
+The kind of report CampusFix is built for: real campus photos of facilities, safety and IT problems. \*On the projector and lab computer photos, the on-screen error message was added digitally.
+
+<table>
+<tr>
+<td align="center"><img src="docs/incident-photos/cracked-hallway-tile.jpg" alt="Cracked and lifted hallway tile" width="210"><br><sub>Cracked and lifted hallway tile</sub></td>
+<td align="center"><img src="docs/incident-photos/leaking-washer.jpg" alt="Washer leaking onto the floor" width="210"><br><sub>Washer leaking onto the floor</sub></td>
+<td align="center"><img src="docs/incident-photos/peeling-paint-water-damage.jpg" alt="Peeling paint and water damage" width="210"><br><sub>Peeling paint and water damage</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/incident-photos/accessible-door-button.jpg" alt="Damaged accessible door button" width="210"><br><sub>Damaged accessible door button</sub></td>
+<td align="center"><img src="docs/incident-photos/exposed-outlet.jpg" alt="Exposed electrical outlet" width="210"><br><sub>Exposed electrical outlet</sub></td>
+<td align="center"><img src="docs/incident-photos/emergency-call-station.jpg" alt="Weathered emergency call station" width="210"><br><sub>Weathered emergency call station</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/incident-photos/dangling-smoke-detector.jpg" alt="Smoke detector hanging from the ceiling" width="210"><br><sub>Smoke detector hanging from the ceiling</sub></td>
+<td align="center"><img src="docs/incident-photos/stuck-vending-machine.jpg" alt="Snack stuck in a vending machine" width="210"><br><sub>Snack stuck in a vending machine</sub></td>
+<td align="center"><img src="docs/incident-photos/projector-overheating.jpg" alt="Projector showing an overheating warning*" width="210"><br><sub>Projector showing an overheating warning*</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/incident-photos/computer-lab-blue-screen.jpg" alt="Lab computer on a blue screen*" width="210"><br><sub>Lab computer on a blue screen*</sub></td>
+</tr>
+</table>
+
 ## Stack
 
 | Layer | Choice |
